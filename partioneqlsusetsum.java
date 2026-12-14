@@ -34,7 +34,7 @@ public class partioneqlsusetsum{
 
     }
     public static void main(String[] args) {
-        int[] nums = {1,5,11,5} ;
+        int[] nums = {1,5,12,5} ;
         boolean ans = solvepartion(nums) ;
         System.out.println(ans);
     }
